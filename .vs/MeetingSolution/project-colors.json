@@ -1,0 +1,21 @@
+{
+  "Version": 1,
+  "ProjectMap": {
+    "2e3ac3cd-1dc8-449d-832c-b072a67c7f6d": {
+      "ProjectGuid": "2e3ac3cd-1dc8-449d-832c-b072a67c7f6d",
+      "DisplayName": "Meeting.Shared",
+      "ColorIndex": 0
+    },
+    "448c124f-248f-4d75-951c-9b8ebbbbb61d": {
+      "ProjectGuid": "448c124f-248f-4d75-951c-9b8ebbbbb61d",
+      "DisplayName": "Meeting.Server",
+      "ColorIndex": 1
+    },
+    "96023830-1725-4e89-a6ee-36ed3732625d": {
+      "ProjectGuid": "96023830-1725-4e89-a6ee-36ed3732625d",
+      "DisplayName": "Meeting.Client",
+      "ColorIndex": 2
+    }
+  },
+  "NextColorIndex": 3
+}
